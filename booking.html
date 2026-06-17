@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book an appointment online at Kings Look Men's Salon & Gents Parlour. Select your service, date, time, and favorite barber.">
+    <title>Book Appointment | Kings Look Men's Salon & Gents Parlour</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styling stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="main-header" id="navbar">
+        <div class="container header-container">
+            <a href="index.html" class="logo" id="logo-link">
+                <span class="gold-text">KINGS</span> LOOK
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="booking.html" class="nav-link">Book Now</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="contact.html" class="nav-link">Find Us</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="tel:01312185336" class="btn btn-outline phone-cta" id="header-phone">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    <span>01312185336</span>
+                </a>
+                <button class="mobile-toggle" id="mobile-menu-toggle" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Subpage Banner -->
+    <section class="page-banner">
+        <div class="container">
+            <h1 class="page-banner-title">Book Session</h1>
+            <p class="page-banner-subtitle">Kings Look Online Booking</p>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="page-section" id="booking">
+        <div class="container">
+            <div class="booking-grid">
+                <div class="booking-info">
+                    <h2 class="section-title">Schedule A <span class="gold-text">Session</span></h2>
+                    <p class="booking-intro">
+                        Skip the waiting queue. Book an appointment online in seconds, choose your preferred services and time, and your barber will be ready at your arrival.
+                    </p>
+                    
+                    <div class="benefit-list">
+                        <div class="benefit-item">
+                            <div class="benefit-check">✓</div>
+                            <p>Priority treatment with zero waiting queues</p>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-check">✓</div>
+                            <p>Select your favorite personal stylist</p>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-check">✓</div>
+                            <p>Free rescheduling via phone call</p>
+                        </div>
+                    </div>
+
+                    <div class="direct-contact-booking">
+                        <p>Prefer the human touch? Give us a direct call:</p>
+                        <a href="tel:01312185336" class="phone-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            01312185336
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="booking-form-wrapper">
+                    <h3>Online Appointment Form</h3>
+                    <form id="appointment-form" class="booking-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="client-name">Your Full Name *</label>
+                                <input type="text" id="client-name" name="name" placeholder="e.g. John Doe" required>
+                                <span class="error-msg" id="name-error">Please enter your name.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="client-phone">Phone Number *</label>
+                                <input type="tel" id="client-phone" name="phone" placeholder="e.g. 017XXXXXXXX" required>
+                                <span class="error-msg" id="phone-error">Please enter a valid phone number.</span>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="service-select">Select Primary Service *</label>
+                                <select id="service-select" name="service" required>
+                                    <option value="" disabled selected>Choose a service</option>
+                                    <optgroup label="Haircutting">
+                                        <option value="Royal Crown Haircut">Royal Crown Haircut (৳250)</option>
+                                        <option value="Classic Skin Fade">Classic Skin Fade (৳200)</option>
+                                        <option value="Kids Royal Haircut">Kids Royal Haircut (৳150)</option>
+                                    </optgroup>
+                                    <optgroup label="Beard & Shave">
+                                        <option value="Signature Beard Trim">Signature Beard Trim (৳150)</option>
+                                        <option value="Hot Towel Charcoal Shave">Hot Towel Charcoal Shave (৳200)</option>
+                                    </optgroup>
+                                    <optgroup label="Treatments">
+                                        <option value="Keratin Hair Smoothing">Keratin Hair Smoothing (৳1500+)</option>
+                                        <option value="Anti-Dandruff Therapy">Anti-Dandruff Deep Therapy (৳400)</option>
+                                        <option value="Hair Nourishing Spa">Hair Nourishing Spa (৳500)</option>
+                                    </optgroup>
+                                    <optgroup label="Facial & Spa">
+                                        <option value="Gold Radiance Facial">Gold Radiance Facial (৳800)</option>
+                                        <option value="Deep Cleansing Charcoal Mask">Deep Cleansing Charcoal Mask (৳300)</option>
+                                        <option value="De-Tan & Skin Lightening">De-Tan & Skin Lightening (৳500)</option>
+                                    </optgroup>
+                                </select>
+                                <span class="error-msg" id="service-error">Please select a service.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="stylist-select">Select Barber/Stylist</label>
+                                <select id="stylist-select" name="stylist">
+                                    <option value="any" selected>Any Available Barber (Recommended)</option>
+                                    <option value="Kabir">Master Stylist Kabir</option>
+                                    <option value="Robin">Barber Specialist Robin</option>
+                                    <option value="Sunny">Senior Groomer Sunny</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="booking-date">Preferred Date *</label>
+                                <input type="date" id="booking-date" name="date" required>
+                                <span class="error-msg" id="date-error">Please select a future date.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="booking-time">Preferred Time Slot *</label>
+                                <select id="booking-time" name="time" required>
+                                    <option value="" disabled selected>Choose a time slot</option>
+                                    <option value="09:00 AM">09:00 AM - 10:00 AM</option>
+                                    <option value="10:00 AM">10:00 AM - 11:00 AM</option>
+                                    <option value="11:00 AM">11:00 AM - 12:00 PM</option>
+                                    <option value="12:00 PM">12:00 PM - 01:00 PM</option>
+                                    <option value="02:00 PM">02:00 PM - 03:00 PM</option>
+                                    <option value="03:00 PM">03:00 PM - 04:00 PM</option>
+                                    <option value="04:00 PM">04:00 PM - 05:00 PM</option>
+                                    <option value="05:00 PM">05:00 PM - 06:00 PM</option>
+                                    <option value="06:00 PM">06:00 PM - 07:00 PM</option>
+                                    <option value="07:00 PM">07:00 PM - 08:00 PM</option>
+                                    <option value="08:00 PM">08:00 PM - 09:00 PM</option>
+                                    <option value="09:00 PM">09:00 PM - 10:00 PM</option>
+                                </select>
+                                <span class="error-msg" id="time-error">Please choose a time slot.</span>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block" id="submit-booking">Confirm Reservation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div class="modal-backdrop" id="success-modal">
+        <div class="modal-content animate-zoom-in">
+            <div class="modal-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                    <polyline points="20 6 9 17 4 12"/>
+                </svg>
+            </div>
+            <h2>Booking Confirmed!</h2>
+            <p>Your session at **Kings Look Men's Salon** has been successfully requested. We have reserved your slot.</p>
+            <div class="booking-receipt" id="booking-receipt-details">
+                <!-- Populated dynamically via JS -->
+            </div>
+            <p class="modal-closing-note">A confirmation code has been generated. Please keep your phone active, we might call you to verify.</p>
+            <button class="btn btn-primary" id="close-modal-btn">Great, See You There</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-main">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <span class="gold-text">KINGS</span> LOOK
+                </a>
+                <p class="footer-desc">Premium Men's Salon & Gents Parlour. Experience grooming at its finest.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="booking.html">Book Appointment</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Find Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Contact Info</h4>
+                <p>Khristan Para, Gopalganj Sadar, Gopalganj</p>
+                <p>Phone: <a href="tel:01312185336">01312185336</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 Kings Look Men's Salon & Gents Parlour. All rights reserved.</p>
+                <p class="developer-credit">Crafted with Luxury & Style</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript logic -->
+    <script src="main.js"></script>
+</body>
+</html>
